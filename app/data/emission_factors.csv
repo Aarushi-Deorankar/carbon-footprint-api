@@ -1,0 +1,4 @@
+transport_mode,kg_co2_per_ton_km
+road,0.062
+air,0.602
+sea,0.016
